@@ -1,6 +1,6 @@
-# GraniteWall
+# SonarScan
 
-GraniteWall is a full-stack monorepo with a FastAPI backend and a React frontend powered by Vite and Tailwind CSS.
+SonarScan is a full-stack monorepo with a FastAPI backend and a React frontend powered by Vite and Tailwind CSS.
 
 ## Project structure
 
